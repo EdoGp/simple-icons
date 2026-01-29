@@ -18,10 +18,10 @@
   "author": "Simple Icons Collaborators",
   "license": "CC0-1.0",
   "devDependencies": {
-    "editorconfig-checker": "3.0.4",
-    "jest": "25.3.0",
+    "editorconfig-checker": "6.1.1",
+    "jest": "30.2.0",
     "jsonlint2": "1.7.1",
-    "svglint": "1.0.5",
+    "svglint": "4.2.0",
     "svgo": "1.3.2",
     "uglify-js": "3.8.1"
   },
